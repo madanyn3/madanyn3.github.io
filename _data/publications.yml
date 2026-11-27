@@ -1,5 +1,5 @@
 # Rendered on /publications/, grouped by `type` in the order of the
-# `publication_types` list in publications.md. Newest first within a group.
+# `publication_types` list in publications.html. Newest first within a group.
 #
 # Template for a new entry (e.g. a preprint):
 #
@@ -8,6 +8,7 @@
 #   authors: ["Madan Y N"]
 #   venue: "arXiv preprint"
 #   year: 2027
+#   doi: ""                    # optional, shown under the venue
 #   note: ""                   # optional, e.g. an award
 #   image: /assets/images/...  # optional thumbnail
 #   image_url: /assets/...     # where the thumbnail links to
@@ -23,8 +24,10 @@
   title: "Modeling Performance of Transformers on FPGA"
   authors: ["Madan Y N", "Ashwin Krishnan", "Manoj Nambiar"]
   venue: >-
-    Student Research Symposium, 30th IEEE International Conference on High
-    Performance Computing, Data, and Analytics (HiPC 2023), Goa, India
+    HiPC 2023 Student Research Symposium. In Proceedings of the 2023 IEEE 30th
+    International Conference on High Performance Computing, Data and Analytics
+    Workshop (HiPCW), Goa, India
+  doi: 10.1109/HiPCW61695.2023.00021
   year: 2023
   note: Best Poster Award
   image: /assets/images/hipc2023-poster-thumb.jpg
@@ -44,5 +47,7 @@
       url: /assets/papers/hipc2023-transformers-fpga.pdf
     - label: Poster (PDF)
       url: /assets/papers/hipc2023-transformers-fpga-poster.pdf
+    - label: IEEE Xplore
+      url: https://ieeexplore.ieee.org/document/10504141
     - label: Project notes
       url: /projects/#transformers-fpga

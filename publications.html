@@ -31,6 +31,7 @@ publication_types:
         {% for a in pub.authors %}{% if a == site.author.name %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
       </p>
       <p class="pub-venue">{{ pub.venue }}, {{ pub.year }}</p>
+      {% if pub.doi %}<p class="pub-venue">DOI: <a href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener noreferrer">{{ pub.doi }}</a></p>{% endif %}
       {% if pub.note and pub.note != "" %}<p><span class="badge">{{ pub.note }}</span></p>{% endif %}
       {% if pub.abstract %}<p class="pub-abstract">{{ pub.abstract }}</p>{% endif %}
       {% if pub.links %}
